@@ -5,6 +5,11 @@ nav_order: 02
 permalink: /aqo/change-log/
 ---
 
+### Compare & rollback of option values
+ [2026-12-01](https://github.com/bizhuka/aqo/commit/45ac5b536fa83c43a6d685d40f8272f32b5b19f3)
+Versions of every field with side by side diff, drill down into nested values, compare with another system (DEV, QAS, PRD) and rollback.
+See [Compare & rollback](/aqo/compare-and-rollback/) with a video.
+
 ### fix alv dropdown empty value
  [2023-01-13](https://github.com/bizhuka/aqo/commit/be20d99dc1cefbf2e472dcba299d0e8058303dc7)
 The error was caused by a leading space

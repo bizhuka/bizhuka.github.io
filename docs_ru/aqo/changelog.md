@@ -5,6 +5,11 @@ nav_order: 02
 permalink: /ru/aqo/change-log/
 ---
 
+### Сравнение и откат значений опций
+[2026-12-01](https://github.com/bizhuka/aqo/commit/45ac5b536fa83c43a6d685d40f8272f32b5b19f3)
+Версии каждого поля со сравнением бок о бок, переход во вложенные значения, сравнение с другой системой (DEV, QAS, PRD) и откат.
+Подробнее и видео: [Сравнение и откат](/ru/aqo/compare-and-rollback/).
+
 ### Пустое значение для выпадающего списка в alv
 [2023-01-13](https://github.com/bizhuka/aqo/commit/be20d99dc1cefbf2e472dcba299d0e8058303dc7)
 Ошибка была вызвана начальным пробелом
