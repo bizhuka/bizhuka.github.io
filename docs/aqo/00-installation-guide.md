@@ -15,9 +15,9 @@ and follow the links
 {: .no_toc }
 You have to install [EUI](https://github.com/bizhuka/eui) library first
 
-### Due to installation problems
+### Web editor
 {: .no_toc }
-the [aqo_ui5](https://github.com/bizhuka/aqo_ui5) version should installed separately as an add-in
+The web editor [aqo_ui5](https://github.com/bizhuka/aqo_ui5) is installed separately as an add-on, see [Web editor](/aqo/web-editor/#installation)
 
 ---
 

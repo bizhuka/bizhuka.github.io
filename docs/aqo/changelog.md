@@ -5,6 +5,11 @@ nav_order: 02
 permalink: /aqo/change-log/
 ---
 
+### Web editor (UI5)
+ [2026-12-04](https://github.com/bizhuka/aqo_ui5/commit/499d999bcaa51d8481b8570ff466e1ea11845b73)
+Options in the browser: values with nested tables, history, compare with system, field catalog of tables, transports, usages, Excel export.
+See [Web editor](/aqo/web-editor/).
+
 ### Compare & rollback of option values
  [2026-12-01](https://github.com/bizhuka/aqo/commit/45ac5b536fa83c43a6d685d40f8272f32b5b19f3)
 Versions of every field with side by side diff, drill down into nested values, compare with another system (DEV, QAS, PRD) and rollback.

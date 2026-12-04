@@ -15,9 +15,9 @@ permalink: /ru/aqo/installation-guide/
 {: .no_toc }
 Установите сначала [EUI](https://github.com/bizhuka/eui)
 
-### В следствии проблем с установкой
+### Веб-редактор
 {: .no_toc }
-версия [aqo_ui5](https://github.com/bizhuka/aqo_ui5) должна быть установлена отдельно как надстройка
+Веб-редактор [aqo_ui5](https://github.com/bizhuka/aqo_ui5) устанавливается отдельно как надстройка, см. [Веб-редактор](/ru/aqo/web-editor/#установка)
 
 ---
 
