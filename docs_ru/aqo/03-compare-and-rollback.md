@@ -6,9 +6,9 @@ permalink: /ru/aqo/compare-and-rollback/
 ---
 
 ### Сравнение и откат значений опций
-Что изменилось в опции, где изменилось и как это вернуть (4 минуты).
+Что изменилось в опции, где изменилось и как это вернуть (около 5 минут).
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fjUQaE7bqk4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="page-video"><video controls preload="metadata"><source src="{{ '/assets/videos/aqo/AQO_05_Compare_RU.mp4' | relative_url }}" type="video/mp4"></video></div>
 
 ### Версии поля
 **Field settings -> View logs**: каждое сохранённое значение поля является версией (дата и пользователь).

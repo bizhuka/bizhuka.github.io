@@ -17,7 +17,7 @@ permalink: /ru/aqo/complex-data-types/
 
 ***
 
-###  В ZAQO_EDITOR_OLD
+###  В ZAQO
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_old_ui_01.png)
 
@@ -27,10 +27,12 @@ permalink: /ru/aqo/complex-data-types/
 
 ***
 
-###  В ZAQO_BSP_EDITOR
-или в **ZAQO_EDITOR** при редактировании таблицы отображается кнопка с количеством записей
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_button.png)
+###  В ZAQO: Edit all
+Поле-таблица отображается кнопкой с количеством строк
+![](/assets/images/aqo-video/02_07.png)
 
-поля ALT_LAND_TEXT
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_complex_types.png)
+Вложенная таблица открывается из своей строки (здесь колонка EMAILS строки ALT_LAND_TEXT)
+![](/assets/images/aqo-video/02_08b.png)
+
+[Веб-редактор](/ru/aqo/web-editor/) показывает вложенные таблицы и диапазоны в браузере.
 

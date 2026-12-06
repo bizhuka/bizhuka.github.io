@@ -4,7 +4,7 @@ title: "AQO - настройки"
 nav_order: 4
 has_children: true
 permalink: /ru/aqo/
-video_link: www.youtube.com/embed/PyuKsp2b-Q8
+# video_link: www.youtube.com/embed/PyuKsp2b-Q8
 ---
 
 ### **AQO** - Abap quick options
@@ -20,8 +20,9 @@ video_link: www.youtube.com/embed/PyuKsp2b-Q8
 ### tr. SE38-> ZAQO_TESTER, tr. SE24 -> ZCL_AQO_TESTER
 {: .no_toc }
 и далее
-### tr. ZAQO_EDITOR_OLD
+### tr. ZAQO
 {: .no_toc }
+[Видео](/ru/aqo/videos/): обзор AQO и редактор ZAQO шаг за шагом
 
 ---
 Разделение на *Пакет* и *Option ID*

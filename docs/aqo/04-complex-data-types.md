@@ -17,7 +17,7 @@ And also the fields of this table, in turn, could be another tables or ranges.
 
 ***
 
-###  In ZAQO_EDITOR_OLD
+###  In ZAQO
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_old_ui_01.png)
 
@@ -27,10 +27,12 @@ or right here
 
 ***
 
-###  In ZAQO_BSP_EDITOR
-Or **ZAQO_EDITOR** during editing a table, a button with the number of entries is displayed
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_button.png)
+###  In ZAQO: Edit all
+A table field is a button with the number of rows
+![](/assets/images/aqo-video/02_07.png)
 
-fields of ALT_LAND_TEXT
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/04_complex_types.png)
+A nested table opens from its row (here the column EMAILS of a row of ALT_LAND_TEXT)
+![](/assets/images/aqo-video/02_08b.png)
+
+The [web editor](/aqo/web-editor/) shows nested tables and ranges in the browser.
 

@@ -5,6 +5,16 @@ nav_order: 02
 permalink: /aqo/change-log/
 ---
 
+### Videos about the ZAQO editor
+ 2026-12-06
+Seven short videos with narration: an overview of AQO, a tour of the editor, new options from ABAP code, field settings and history, compare & rollback, the other tabs of an option, and production with its edit rights and locks. See [Videos](/aqo/videos/). View logs of a field now shows the login and the full name of the user. CREATE rejects a new field without a dictionary type (for example `TYPE i`: use `INT4`), and the editor shows a message for such a field instead of a short dump in View all / Edit all. The page [Which transaction to choose](/aqo/which-transaction-to-choose/) names the current transactions.
+
+### Web editor 0.5.1
+ 2026-12-05
+Order of the fields by drag & drop, own icon of BAdI options, name and login of the user in locks and conflicts.
+Core: options are created only by a program in the development client, also from Eclipse ADT without SAP GUI; repeated `CREATE` calls use a cache.
+See [CHANGELOG](https://github.com/bizhuka/aqo_ui5/blob/master/CHANGELOG.md).
+
 ### Web editor (UI5)
  [2026-12-04](https://github.com/bizhuka/aqo_ui5/commit/499d999bcaa51d8481b8570ff466e1ea11845b73)
 Options in the browser: values with nested tables, history, compare with system, field catalog of tables, transports, usages, Excel export.

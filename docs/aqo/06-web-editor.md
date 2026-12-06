@@ -24,7 +24,8 @@ Changes: [CHANGELOG](https://github.com/bizhuka/aqo_ui5/blob/master/CHANGELOG.md
 * **Edit values**: texts, numbers, dates, times, check boxes, fixed values, search helps (by **TABLE-FIELD**), ranges, long texts, tables with nested tables. The same checks as in SAP GUI, an error opens the cell with the problem
 * **History** of every field: compare 2 versions side by side and restore an old value
 * **Compare with system**: another system by RFC destination (SM59, type 3), take the remote values
-* **Technical** (DEV only): description, TABLE-FIELD, editable in PROD, delete a field or the whole option, **field catalog** of a table
+* **Technical** (DEV only): description, TABLE-FIELD, editable in PROD, **order of the fields** (drag & drop by the handle), delete a field or the whole option, **field catalog** of a table
+* **BAdI options** ([FIND_BADI](/aqo/badi-04/)) have their own puzzle icon in the lists and in the title
 * **Transport**: requests and tasks that contain the option. **Info**: description, number of previous values, menu in ZAQO, the last call of the option (program, include, line) and **Scan ABAP code** for usages
 * Excel export of a table, **Share** (link or e-mail), English and Russian
 
@@ -42,6 +43,7 @@ The history button of a field shows all saved values. Rows are matched like in a
 
 ### Technical settings and field catalog
 Tab **Technical** in the development system: description of a field, TABLE-FIELD (for value helps), editable in PROD, delete a field.
+Drag a field by its handle to change the **order of the fields**: after the save the Values tab and SAP GUI show the new order.
 
 ![Technical]({{ '/assets/images/aqo-web/technical.png' | relative_url }})
 
@@ -69,9 +71,16 @@ On macOS ADT registers the handler during the installation.
 
 ### Locks
 The web editor works like every Fiori app: each request is independent, no stateful BSP is needed.
-* When an option is opened, a lock of another user (for example in SAP GUI) is shown
+* When an option is opened, a lock of another user (for example in SAP GUI) is shown with the name and the login
 * **Save** locks the option, checks that nobody saved it in the meantime, saves and unlocks it in one request
-* If somebody else saved it, you get "The option was changed by another user. Please reload it": nothing is overwritten
+* If somebody else saved it, you get "The option was changed by another user. Please reload it" with the last change of a value (name, login, date): nothing is overwritten
+
+### New options
+The web editor does not create options. An option is created by the program that uses it (`ZCL_AQO_OPTION=>CREATE`), in the development client only:
+in SAP GUI, in a background job or directly in Eclipse ADT (`F9` on a class with `IF_OO_ADT_CLASSRUN`, ABAP Unit) without a dialog.
+In other clients `CREATE` raises `ZCX_AQO_EXCEPTION` for an option that does not exist.
+An option is read once per session: repeated calls of `CREATE` and `FIND_BADI` use a cache without database access.
+It is written only when it is new or its declaration has changed.
 
 ### Installation
 Install [abapGit](https://docs.abapgit.org/guide-install.html), then (online repository or offline ZIP):

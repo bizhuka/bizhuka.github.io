@@ -59,7 +59,7 @@ More from  [Example №05 Tree (group by fields)](https://github.com/bizhuka/xtt
 
 ***
 
-### tr. ZAQO_EDITOR_OLD
+### tr. ZAQO
 
 For this purpose, a new group of buttons has appeared in the editor menu for viewing and uploading templates\
 When downloading a new version of the template, you can add a small note (field **Description**)\

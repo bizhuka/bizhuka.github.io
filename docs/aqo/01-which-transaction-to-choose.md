@@ -8,57 +8,40 @@ permalink: /aqo/which-transaction-to-choose/
 ### Which transaction to choose?
 {: .no_toc }
 
-At the moment there are 6 transactions that can be divided into 2 groups:
-* **EDITOR** - To edit options
-* **VIEWER** -  To view the options (often only them are left in the productive system)
+| Where | Edit | View only |
+|---|---|---|
+| SAP GUI | **ZAQO** | **ZAQO_VIEWER_OLD** |
+| Browser | [Web editor](/aqo/web-editor/): report `ZAQO_UI5` or the SAP Fiori launchpad | the same, with view rights only |
 
-If the mandate is open for change **ZCL_AQO_HELPER=\>IS_DEV_MANDT( )** all fields in the options are opened for change in **EDITOR** transactions.
-On other systems, only fields marked as **Editable in prod** can be edited.
+**ZAQO_EDITOR_OLD** is the old name of **ZAQO**: the same program `ZAQO_EDITOR3`, kept for existing roles.\
+All editors work with the same options, the same history and the same checks.
+
+In the development client (**ZCL_AQO_HELPER=\>IS_DEV_MANDT( )**: the client has "Automatic recording of changes" in table T000)
+all fields of an option can be changed.
+In all other clients only the fields marked **Editable in prod** can be changed, and new fields cannot be added.
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_edit_in_prod_01.png)
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_edit_in_prod_02.png)
 
-### 1. - ZAQO_EDITOR_OLD
-Or **ZAQO_VIEWER_OLD** for view
+### SAP GUI: ZAQO
+The main, most tested transaction. The [videos](/aqo/videos/) show it step by step.
 
-The main, most tested transaction
-
-Pros:
-* Familiar interface (you need to get used to SAPUI5)
-* Can display a table of tables or range inside a table
-* Display previous field values
-* It is convenient to work with simple tables in ALV (In UI5, you can upload / download a table in CSV for editing in Excel)
-* Working with range is more convenient
+* The tree: recently opened and recently created options, structure search, free search (also inside the stored values), user preferences
+* An input for every type of field: parameter, range, check box, drop down list, date, time, long text, table
+* A table of tables, or a range inside a table
+* Previous values of every field, compare and rollback
+* Simple tables in ALV
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_edit_range.png)
 
-* In the catalog fields and rows in tables can be moved with the cursor (though in SORTED TABLE the order will changed after saving)
+* In the field catalog, fields and the rows of tables can be moved with the mouse (in a SORTED TABLE the order changes after the save)
 
 ![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_drag.png)
 
-Cons:
-* The "old" maintenance interface based on fm 'FREE_SELECTIONS_DIALOG'
-* Checkbox, combobox and datetime fields are not available
+### Browser: web editor
+The optional add-on [aqo_ui5](https://github.com/bizhuka/aqo_ui5): the same options in the browser, from the SAP Fiori launchpad,
+from a link in an e-mail or with the report `ZAQO_UI5`. See [Web editor (UI5)](/aqo/web-editor/).
 
-### 2. - ZAQO_BSP_EDITOR
-Or **ZAQO_BSP_VIEWER** for view
-
-Transaction based on BSP application. (Available as an add-on https://github.com/bizhuka/aqo_ui5)\
-Launches the default browser (preferably Chrome)
-
-You can send the url options to the consultant
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_url_01.png)
-
-### 3. - ZAQO_EDITOR
-Or **ZAQO_VIEWER** for view
-
-Launches Internet Explorer inside the SAP GUI. (Available as an add-on https://github.com/bizhuka/aqo_ui5)\
-For the transaction, you need the Internet (unlike BSP, it downloads the sapui5 library from https://sapui5.hana.ondemand.com)
-
-It may also could drilldown in the code (the place where the option was created)
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_drilldown_02.png)
-
-and field descriptions (SE11)
-
-![](https://raw.githubusercontent.com/wiki/bizhuka/aqo/src/01_drilldown_01.png)
+The old add-on transactions **ZAQO_BSP_EDITOR** / **ZAQO_BSP_VIEWER** (BSP in the browser)
+and **ZAQO_EDITOR** / **ZAQO_VIEWER** (Internet Explorer inside SAP GUI) are replaced by the web editor.

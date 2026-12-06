@@ -45,7 +45,7 @@ This means you have to delete top-level fields by yourself.
 
 ### Automatic class check
 
-For class-based options, you can now simply activate the class and not instantiate it with **F8** in the code editor. Once the class is activated, the existing option can be opened in the `ZAQO_EDITOR_OLD` editor. In this case, the mapping of the option with the class definition will be checked automatically and a window with changes will be displayed when the option is opened.
+For class-based options, you can now simply activate the class and not instantiate it with **F8** in the code editor. Once the class is activated, the existing option can be opened in the `ZAQO` editor. In this case, the mapping of the option with the class definition will be checked automatically and a window with changes will be displayed when the option is opened.
 
 You can disable this behavior by this switch.
 

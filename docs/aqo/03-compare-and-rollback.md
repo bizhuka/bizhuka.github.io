@@ -6,9 +6,9 @@ permalink: /aqo/compare-and-rollback/
 ---
 
 ### Compare & rollback of option values
-See what changed in an option, where it changed, and get it back (4 minutes).
+See what changed in an option, where it changed, and get it back (3.5 minutes).
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Inx3NtlWqlM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="page-video"><video controls preload="metadata"><source src="{{ '/assets/videos/aqo/AQO_05_Compare_EN.mp4' | relative_url }}" type="video/mp4"></video></div>
 
 ### Versions of a field
 **Field settings -> View logs**: every saved value of a field is a version (date and user).
